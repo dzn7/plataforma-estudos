@@ -1,0 +1,5 @@
+export { PaginaInicio } from './PaginaInicio'
+export { PaginaExplorar } from './PaginaExplorar'
+export { PaginaMeusCursos } from './PaginaMeusCursos'
+export { PaginaProgresso } from './PaginaProgresso'
+export { PaginaCertificados } from './PaginaCertificados'

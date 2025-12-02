@@ -1,0 +1,6 @@
+export { useArmazenamentoLocal } from './useArmazenamentoLocal'
+export { useModal } from './useModal'
+export { useFormulario } from './useFormulario'
+export { usePesquisa } from './usePesquisa'
+export { useMediaQuery, useDispositivoMovel, useTablet, useDesktop } from './useMediaQuery'
+export { useCarregamento } from './useCarregamento'
